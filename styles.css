@@ -259,35 +259,16 @@ textarea:focus-visible {
 }
 
 .brand-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
+  flex-shrink: 0;
 }
 
-.brand-badge {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  background-color: var(--royal-black);
-  color: var(--royal-gold);
-  font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 700;
-  border: 1px solid rgba(201, 162, 39, 0.55);
-}
-
-.brand-text {
-  font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--royal-black);
-}
-
-.brand-text span {
-  color: var(--royal-gold-dark);
+.brand-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
 }
 
 .nav-desktop {
@@ -1160,11 +1141,19 @@ textarea:focus-visible {
   gap: 32px;
 }
 
-.footer-brand-name {
-  font-family: var(--font-serif);
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--royal-white);
+.footer-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background-color: var(--royal-white);
+  border: 1px solid rgba(201, 162, 39, 0.45);
+}
+
+.footer-logo {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
 }
 
 .footer-desc {
@@ -1255,6 +1244,9 @@ textarea:focus-visible {
 @media (min-width: 640px) {
   .container {
     padding: 0 24px;
+  }
+  .brand-logo {
+    height: 46px;
   }
   .section {
     padding: 84px 0;

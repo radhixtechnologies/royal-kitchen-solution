@@ -56,6 +56,7 @@ $localBusinessSchema = json_encode([
     '@context' => 'https://schema.org',
     '@type' => 'LocalBusiness',
     'name' => BUSINESS['name'],
+    'logo' => 'https://royalkitchensolution.com/images/royal%20logo.jpeg',
     'telephone' => '+917011546526',
     'email' => BUSINESS['email'],
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
@@ -91,9 +92,8 @@ $galleryJson = json_encode($galleryItems, JSON_UNESCAPED_SLASHES | JSON_UNESCAPE
   <header id="site-header" class="site-header">
     <div class="container">
       <div class="header-inner">
-        <a href="#home" class="brand-link">
-          <span class="brand-badge">R</span>
-          <span class="brand-text"><span>Royal</span> Kitchen Solution</span>
+        <a href="#home" class="brand-link" aria-label="<?= h(BUSINESS['name']) ?> Home">
+          <img src="images/royal%20logo.jpeg" alt="<?= h(BUSINESS['name']) ?> Logo" width="1600" height="533" class="brand-logo" />
         </a>
 
         <nav aria-label="Primary Navigation" class="nav-desktop">
@@ -580,10 +580,9 @@ $galleryJson = json_encode($galleryItems, JSON_UNESCAPED_SLASHES | JSON_UNESCAPE
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="brand-link">
-            <span class="brand-badge">R</span>
-            <span class="footer-brand-name"><?= h(BUSINESS['name']) ?></span>
-          </div>
+          <a href="#home" class="footer-logo-wrap" aria-label="<?= h(BUSINESS['name']) ?> Home">
+            <img src="images/royal%20logo.jpeg" alt="<?= h(BUSINESS['name']) ?> Logo" width="1600" height="533" class="footer-logo" />
+          </a>
           <p class="footer-desc">
             Professional kitchen chimney cleaning, repair, installation, and maintenance services delivered conveniently at your doorstep.
           </p>
