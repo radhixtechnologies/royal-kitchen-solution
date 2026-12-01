@@ -83,7 +83,7 @@ $galleryJson = json_encode($galleryItems, JSON_UNESCAPED_SLASHES | JSON_UNESCAPE
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=<?= filemtime(__DIR__ . '/styles.css') ?>" />
   <script type="application/ld+json"><?= $localBusinessSchema ?></script>
 </head>
 <body>
@@ -93,7 +93,7 @@ $galleryJson = json_encode($galleryItems, JSON_UNESCAPED_SLASHES | JSON_UNESCAPE
     <div class="container">
       <div class="header-inner">
         <a href="#home" class="brand-link" aria-label="<?= h(BUSINESS['name']) ?> Home">
-          <img src="images/royal%20logo.jpeg" alt="<?= h(BUSINESS['name']) ?> Logo" width="1600" height="533" class="brand-logo" />
+          <img src="images/royal%20logo.jpeg" alt="<?= h(BUSINESS['name']) ?> Logo" width="138" height="46" class="brand-logo" />
         </a>
 
         <nav aria-label="Primary Navigation" class="nav-desktop">
@@ -581,7 +581,7 @@ $galleryJson = json_encode($galleryItems, JSON_UNESCAPED_SLASHES | JSON_UNESCAPE
       <div class="footer-grid">
         <div>
           <a href="#home" class="footer-logo-wrap" aria-label="<?= h(BUSINESS['name']) ?> Home">
-            <img src="images/royal%20logo.jpeg" alt="<?= h(BUSINESS['name']) ?> Logo" width="1600" height="533" class="footer-logo" />
+            <img src="images/royal%20logo.jpeg" alt="<?= h(BUSINESS['name']) ?> Logo" width="132" height="44" class="footer-logo" />
           </a>
           <p class="footer-desc">
             Professional kitchen chimney cleaning, repair, installation, and maintenance services delivered conveniently at your doorstep.
